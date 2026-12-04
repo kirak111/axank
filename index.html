@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eres mi universo</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="k3.css">
+</head>
+
+<body>
+
+<canvas id="stars"></canvas>
+
+<section class="view on" id="home">
+
+    <div class="title">
+        <p class="eyebrow">UN UNIVERSO HECHO PARA NOSOTROS</p>
+        <h1>Eres mi universo</h1>
+        <p>Hoy no es un día especial. Solo quería recordártelo.</p>
+    </div>
+
+    <div class="sys">
+        <div class="sun"></div>
+
+        <div class="orbit o1">
+            <div class="slot">
+                <div class="counter">
+                    <a class="planet p1" href="amor.html">
+                        <span>Lo que amo de ti</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="orbit o2">
+            <div class="slot">
+                <div class="counter">
+                    <a class="planet p2" href="recuerdos.html">
+                        <span>Nuestros momentos</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="orbit o3">
+            <div class="slot">
+                <div class="counter">
+                    <a class="planet p3" href="promesa.html">
+                        <span>Lo que te prometo</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <p class="hint">
+        Toca un planeta para descubrirlo
+    </p>
+
+    <!-- GIFs decorativos -->
+    <img class="gif gif-random" src="mbappe.gif" alt="" aria-hidden="true" onerror="this.hidden=true">
+    <img class="gif gif-random" src="mentalista.gif" alt="" aria-hidden="true" onerror="this.hidden=true">
+    <img class="gif gif-random" src="saitama.gif" alt="" aria-hidden="true" onerror="this.hidden=true">
+    <img class="gif gif-random" src="kurapika.gif" alt="" aria-hidden="true" onerror="this.hidden=true">
+
+    <!-- Reproductor de vinilo -->
+    <div class="vinyl-player" id="vinyl-player">
+
+        <div class="vinyl-heading">
+            <span>NUESTRA BANDA SONORA</span>
+            <button class="vinyl-list-button" id="toggle-playlist" aria-label="Mostrar canciones">☷</button>
+        </div>
+
+        <button class="record-button" id="record-button" aria-label="Reproducir o pausar el vinilo">
+            <span class="record">
+                <span class="record-grooves"></span>
+                <span class="record-label">
+                    <img src="fotos/pareja.jpg" alt="" onerror="this.hidden=true">
+                    <span class="record-heart">♥</span>
+                </span>
+            </span>
+        </button>
+
+        <p class="vinyl-song" id="vinyl-song">Elige una canción</p>
+        <p class="vinyl-status" id="vinyl-status">Pulsa el disco para comenzar ♪</p>
+
+        <div class="vinyl-controls">
+            <button id="previous-song" aria-label="Canción anterior">|◀</button>
+            <button id="play-song" aria-label="Reproducir o pausar">▶</button>
+            <button id="next-song" aria-label="Siguiente canción">▶|</button>
+        </div>
+
+        <div class="volume-control">
+            <span>♪</span>
+            <input type="range" id="vinyl-volume" min="0" max="1" step="0.01" value="0.7" aria-label="Volumen">
+        </div>
+
+        <div class="playlist" id="playlist">
+            <p class="playlist-title">Nuestras canciones</p>
+            <div id="playlist-items"></div>
+        </div>
+
+        <audio id="vinyl-audio" preload="none"></audio>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
